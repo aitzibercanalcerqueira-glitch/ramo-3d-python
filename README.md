@@ -1,7 +1,7 @@
 # 3D Bouquet in Python
 An animated, roating 3D flower bouquet drawn with ASCII-style letters, built from scratch with Python and tkinter. No external libraries.
 
-![Bouquet](flores.png)
+![Bouquet](flores%20.png)
 
 ## Features
 - 3D point-cloud rendering with rotation and camera tilt
